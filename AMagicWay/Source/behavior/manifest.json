@@ -1,0 +1,51 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "A Magic Way - 100 Spell Expansion",
+    "description": "Separate 100-spell extension for A Magic Way v1.9. Requires the original A Magic Way Behavior Pack.",
+    "uuid": "67f6b761-a7e1-4ff8-8532-cabe3cc2e8ad",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "7ee9295c-3a6e-48e7-a12d-2b24e73d458f",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.1.0"
+    },
+    {
+      "uuid": "cd107d2a-333f-4347-ab54-6917142be0d7",
+      "version": [
+        1,
+        9,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "OpenAI"
+    ],
+    "product_type": "addon"
+  }
+}

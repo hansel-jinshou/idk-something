@@ -1,0 +1,45 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "A Magic Way - 100 Spell Expansion Resources",
+    "description": "Spell icons for the A Magic Way 100 Spell Expansion.",
+    "uuid": "43ad8030-7754-4bf8-8d37-4851dca675a2",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "ca0d6531-1e78-47e4-ba21-56f44052b54f",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "67f6b761-a7e1-4ff8-8532-cabe3cc2e8ad",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "OpenAI"
+    ],
+    "product_type": "addon"
+  }
+}
