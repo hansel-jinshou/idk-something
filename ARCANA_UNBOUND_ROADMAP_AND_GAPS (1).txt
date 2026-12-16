@@ -1,0 +1,84 @@
+================================================================================
+A MAGIC WAY: ARCANA UNBOUND — AUDIT, COMPLETED WORK & FUTURE IDEA BANK
+Version: v2.2.0 | Target: Minecraft Bedrock 1.21+ / 1.26.50+ Dimensions (Android)
+Base Dependency: A Magic Way v1.9 (cd107d2a-333f-4347-ab54-6917142be0d7)
+================================================================================
+
+1. CURRENT BUILD SNAPSHOT (SHIPPED IN v2.2.0)
+--------------------------------------------------------------------------------
+- 300 Registered Spells (100 General, 50 Nether, 50 Disaster, 50 Astral &
+  Celestial, 30 Necromancy/Illusion/Runic, 5 Aether & Magic Kingdom, 5 Godlike,
+  10 Signature)
+- TWO Separate Custom Dimensions (`amw_au:aether_fallen` & `amw_au:magic_kingdom`
+  with automatic sky-realm fallback for older Android builds):
+  1) Aether: The Fallen Realm — Sanctuary of Severed Wings (with waterfalls &
+     Return Astral Door), Cathedral of Fallen Angels (with sculpted giant wings
+     & stained glass), Olympian Throne of the Fallen God (27-block colonnade &
+     floating cracked golden Sky Halo Ring), Crimson Grand Casino Dome, and
+     Celestium/Arcane Ore Geodes
+  2) The Magic Kingdom — Grand Phantom Gatehouse (with walk-through Return
+     Phantom Wall), 30x30x32 Sovereign Spellcastle (4 spiral turrets & Throne
+     Hall), Royal Mage Library & Cherry Gardens, and Royal Quarry Vault
+- Walk-Through Portals:
+  * Astral Gate / Astral Gate Keystone spawns a real walk-through Marble +
+    Warped Door portal that teleports players into Aether: The Fallen Realm
+  * Phantom Wall Passage / Royal Scepter (Sneak+Use) conjures a solid-looking
+    3x3 passable Phantom Wall (`amw_au:phantom_wall_block`) — walk straight
+    through it into The Magic Kingdom!
+- 4 World Bosses + Animated Angels & Royal Guards (26 Total Custom Entities):
+  * Aetherion, The Fallen God (1100 HP Boss, twin rotating halos & 4 wings)
+  * Fallen Seraph (6 flapping wings + halo + radiant blade)
+  * Royal Arcane Guard, Astral Door Portal, Astral Archon, Calamity Behemoth,
+    Crimson Croupier — all with walk/idle/attack animation controllers
+- 31 Weapons, Relics & Gear: Dawnbreaker Greatsword, Magic Kingdom Royal Scepter,
+  Voidhook Staff, Arcane Compendium Tome, Loaded Destiny Charm, Disaster Ward
+  Totem, Celestial Flying Carpet, Astral Broom, plus 12 3D Armor Sets (48 pcs)
+- 5 Mineable Magical Ores (`celestium_ore`, `aetherium_ore`, `pyroclast_ore`,
+  `chronoglass_ore`, `voidcrystal_ore`) + `heaven_marble` + `phantom_wall_block`
+
+2. COMPLETED PRIORITY CHECKLIST (v2.0 -> v2.2)
+--------------------------------------------------------------------------------
+[PRIORITY 1 — SEPARATE DIMENSIONS, GRAND ARCHITECTURE & PORTALS]
+  [x] Register `amw_au:aether_fallen` & `amw_au:magic_kingdom` Bedrock dimensions
+  [x] Build monumental Aether heaven cathedral, winged arches, Fallen God throne,
+      sky halo ring, waterfalls & Magic Kingdom 4-turret Sovereign Spellcastle
+  [x] Walk-through Astral Doorway portal (spell & Keystone)
+  [x] Passable fake brick wall (`amw_au:phantom_wall_block`) leading to The
+      Magic Kingdom (`Phantom Wall Passage` spell & Royal Scepter)
+  [x] Embed Celestium & all 5 arcane ores inside both dimensions
+
+[PRIORITY 2 — ANIMATED ANGELS, BOSSES & 3D COMBAT MODELS]
+  [x] Add Aetherion (The Fallen God), 6-wing Fallen Seraph & Royal Arcane Guard
+  [x] Wire `animation_controllers` across Archon, Behemoth, Croupier, Fallen
+      God, Fallen Seraph, Royal Guard, Shadow Sentinel & Arcane Peddler
+  [x] Sculpt 12 distinct 3D armor sets, 2-layer staves, Dawnbreaker Greatsword,
+      Kingdom Royal Scepter, flying broom, 2-seat carpet & 4-suit dice/cards
+
+[PRIORITY 3 — SURVIVAL PROGRESSION, AUDIO & SAFE TERRAIN]
+  [x] Survival crafting & smelting recipes for all ores, marble, armor & gear
+  [x] Custom Vorbis .ogg sound effects + 128x128 particle sprite sheet + PBR maps
+  [x] Arcane Compendium Tome UI (Safe Terrain toggle, Ward zones, Realm guide)
+
+3. REMAINING POLISH & FUTURE v3.0 EXPANSION IDEAS
+--------------------------------------------------------------------------------
+  [ ] Live On-Device Android Bedrock Playtesting & Balance Tuning (all builds
+      verified statically in container; requires in-world Android session)
+  [ ] Overworld Surface Ruined Portal & Sunken Temple Jigsaw Structures
+  [ ] Additional Mounts & Curios: Umbral Shadow Hound, Frostwyrm Glider Wings,
+      Starlight Arcane Fishing Rod, Arcane Scroll Case pouch UI
+  [ ] Consumable Magic Elixirs: Flask of Bottled Supernova, Elixir of Luck
+
+================================================================================
+Generated for A Magic Way: Arcana Unbound (amw_au) v2.2.0
+================================================================================
+
+prompt:
+
+anyways the models are good they do lack attack animation and intelligence they should be strategic too and very strong also spotted a few bugs and also can you make a world generation loading screen for it and a few other ideas also why does the wands look like that in my hand you shall fix it I placed the images inside this repository
+https://github.com/hansel-jinshou/idk-something
+and also use multiple references copy if needed and create rituals, custom blocks, custom magic items, magic structures and kingdoms in overworld and more worlds only accessible through secret magic places a hidden magic finder also can you fix invisible bridge I don't see it also the armor is good but not enough because the 3d model is too small for my character as you may see and look how the armored one actually looks like also in magic there's support, magic, battle, healing, tactical and more also can you create more features etc etc add more ideas I haven't thought of oh and add potions relics and stuff for novelty api ykyk as there is only the ring but still following the style and also can you atleast make the armor look a little more different they just look the same but colored and also the hat looks bugged including the mobs they look idk and you may use the mods even copy their entire animations and code but I put 5 mods and even an updated hand of God mod don't focus only in that check all those mods and add features and abilities as spells or skills as part of this great mod lad
+
+more instructions in the .txt files
+
+and the main a magic way inbound main mod latest update rn here
+https://github.com/hansel-jinshou/idk-something
